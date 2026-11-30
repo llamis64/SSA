@@ -1,0 +1,122 @@
+{
+  "appTitle": "Smart Assistance",
+  "@appTitle": {
+    "description": "The title of the application"
+  },
+  "login": "Login",
+  "@login": {
+    "description": "Login button text"
+  },
+  "register": "Register",
+  "@register": {
+    "description": "Register button text"
+  },
+  "email": "Email",
+  "@email": {
+    "description": "Email field label"
+  },
+  "password": "Password",
+  "@password": {
+    "description": "Password field label"
+  },
+  "dashboard": "Dashboard",
+  "@dashboard": {
+    "description": "Dashboard screen title"
+  },
+  "courses": "Courses",
+  "@courses": {
+    "description": "Courses section"
+  },
+  "schedule": "Schedule",
+  "@schedule": {
+    "description": "Schedule section"
+  },
+  "assignments": "Assignments",
+  "@assignments": {
+    "description": "Assignments section"
+  },
+  "notes": "Notes",
+  "@notes": {
+    "description": "Notes section"
+  },
+  "notifications": "Notifications",
+  "@notifications": {
+    "description": "Notifications section"
+  },
+  "profile": "Profile",
+  "@profile": {
+    "description": "Profile menu item"
+  },
+  "settings": "Settings",
+  "@settings": {
+    "description": "Settings menu item"
+  },
+  "logout": "Logout",
+  "@logout": {
+    "description": "Logout menu item"
+  },
+  "classrooms": "Classrooms",
+  "@classrooms": {
+    "description": "Classrooms section"
+  },
+  "teacherId": "Teacher ID",
+  "@teacherId": {
+    "description": "Teacher ID label"
+  },
+  "studentId": "Student ID",
+  "@studentId": {
+    "description": "Student ID label"
+  },
+  "addCourse": "Add Course",
+  "@addCourse": {
+    "description": "Add course button"
+  },
+  "addAssignment": "Add Assignment",
+  "@addAssignment": {
+    "description": "Add assignment button"
+  },
+  "generateSchedule": "Generate Schedule",
+  "@generateSchedule": {
+    "description": "Generate schedule button"
+  },
+  "createAccount": "Create Account",
+  "@createAccount": {
+    "description": "Create account button"
+  },
+  "darkMode": "Dark Mode",
+  "@darkMode": {
+    "description": "Dark mode toggle"
+  },
+  "lightMode": "Light Mode",
+  "@lightMode": {
+    "description": "Light mode toggle"
+  },
+  "firstName": "First Name",
+  "@firstName": {
+    "description": "First name field"
+  },
+  "lastName": "Last Name",
+  "@lastName": {
+    "description": "Last name field"
+  },
+  "selectRole": "Select Role",
+  "@selectRole": {
+    "description": "Role selection prompt"
+  },
+  "student": "Student",
+  "@student": {
+    "description": "Student role"
+  },
+  "teacher": "Teacher",
+  "@teacher": {
+    "description": "Teacher role"
+  },
+  "confirmPassword": "Confirm Password",
+  "@confirmPassword": {
+    "description": "Confirm password field"
+  },
+  "courseRegistration": "Course Registration",
+  "@courseRegistration": {
+    "description": "Course registration screen"
+  }
+}
